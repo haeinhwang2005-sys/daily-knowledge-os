@@ -11,7 +11,7 @@ from google.genai import types
 KST = timezone(timedelta(hours=9))
 today_str = datetime.now(KST).strftime("%Y-%m-%d")
 
-# 중앙일보 최신 주요 기사 수집 (Google News RSS 기반 중앙일보 전용 피드 - 100% 안정 작동)
+# 중앙일보 최신 주요 기사 수집 (Google News RSS 기반 중앙일보 전용 피드)
 QUERIES = [
     "site:joongang.co.kr 경제 금리 환율 물가",
     "site:joongang.co.kr 국제 외교 정상회담 통상",
@@ -94,7 +94,8 @@ result = json.loads(response.text)
 result["date"] = today_str
 result["source"] = "중앙일보"
 
-with open("today.json", "w", encoding="utf-8") as f:
+os.makedirs("docs", exist_ok=True)
+with open("docs/today.json", "w", encoding="utf-8") as f:
     json.dump(result, f, ensure_ascii=False, indent=2)
 
 print("생성 완료:", json.dumps(result, ensure_ascii=False))
