@@ -1,11 +1,23 @@
 {
   "date": "2026-12-17",
-  "source": "중앙일보",
-  "category": "거시·경제",
-  "headline": "테크노달러 역설과 반도체 현물가 폭락",
-  "zone1": "D램 모듈 현물가 폭락과 AI 거품론 부각",
-  "zone2": "테크주 주가 변동성 확대 및 환율 리스크 증대",
-  "zone3": "수출 주력 기업 실적 타격 및 물가 불안 우려",
-  "zone4_pos": "IT 하드웨어 및 수입 물가 안정화 기대",
-  "zone4_neg": "수출 기업 실적 악화 및 주가 하락 주의"
+  "title": "한은 현관에 근조화환…노조 “지방 이전 발표땐 정부와 전면전” - 중앙일보",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQM0RYQW1ZX3VJeHJseWJ6QTlSUlYtYnlmU1A0S21NTmwtYUJIcHZlRFVxd05SMEJlT24zUDRnR1JSTVdjWmZQWkx3R3E4MUI0RVZDUkZn?oc=5",
+  "zones": [
+    {
+      "label": "1. 핵심 이슈",
+      "text": "한국은행 노조, 지방 이전 추진에 반발하며 전면전 선포"
+    },
+    {
+      "label": "2. 발생 배경",
+      "text": "정부의 공공기관 지방 이전 정책에 따른 본점 압박 때문"
+    },
+    {
+      "label": "3. 내 지갑 영향",
+      "text": "금융 정책 혼선 우려로 단기적 시장 불확실성 증대 가능"
+    },
+    {
+      "label": "4. 일상·행동",
+      "text": "향후 수도권 금융 공공기관들의 동향 변화에 주목할 시점"
+    }
+  ]
 }
