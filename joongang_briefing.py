@@ -7,9 +7,15 @@ from datetime import datetime
 from google import genai
 from google.genai import types
 
-RSS_URL = "https://news.google.com/rss/search?q=site:joongang.co.kr+경제+OR+정책+OR+금리+OR+부동산+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+import urllib.parse
+import urllib.request
 
-req = urllib.request.Request(RSS_URL, headers={"User-Agent": "Mozilla/5.0"})
+RSS_URL = "https://news.google.com/rss/search?q=site:joongang.co.kr+%EA%B2%BD%EC%A0%9C+OR+%EC%A0%95%EC%B1%85+OR+%EA%B8%88%EB%A6%AC+OR+%EB%B6%80%EB%8F%99%EC%82%B0+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+
+headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+}
+req = urllib.request.Request(RSS_URL, headers=headers)
 with urllib.request.urlopen(req, timeout=15) as res:
     xml_data = res.read()
 
