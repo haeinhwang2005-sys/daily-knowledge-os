@@ -66,7 +66,7 @@ for attempt in range(3):
 summary = json.loads(response.text)
 
 os.makedirs("docs", exist_ok=True)
-    kst_now = datetime.now(timezone.utc) + timedelta(hours=9)
+kst_now = datetime.now(timezone.utc) + timedelta(hours=9)
 output = {
     "date": kst_now.strftime("%Y-%m-%d"),
     "title": title,
