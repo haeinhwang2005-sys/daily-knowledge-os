@@ -1,9 +1,8 @@
 import json
 import os
 import time
-import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
 from google import genai
 from google.genai import types
 
@@ -67,8 +66,9 @@ for attempt in range(3):
 summary = json.loads(response.text)
 
 os.makedirs("docs", exist_ok=True)
+    kst_now = datetime.now(timezone.utc) + timedelta(hours=9)
 output = {
-    "date": datetime.now().strftime("%Y-%m-%d"),
+    "date": kst_now.strftime("%Y-%m-%d"),
     "title": title,
     "url": link,
     "zones": [
@@ -78,7 +78,6 @@ output = {
         {"label": "4. 일상·행동", "text": summary.get("life", "")},
     ],
 }
-
 with open("docs/today.json", "w", encoding="utf-8") as f:
     json.dump(output, f, ensure_ascii=False, indent=2)
 
